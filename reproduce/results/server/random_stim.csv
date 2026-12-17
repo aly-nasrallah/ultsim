@@ -1,0 +1,10 @@
+task,n,gates,measurements,method,threads,seconds,note,exponent
+random_stim,3000,11405150,453000,ultsim (C) one shot,120,3.1443364470032975,,
+random_stim,3000,11405150,453000,"ultsim (C) symbolic, all branches",120,53.00257374503417,,
+random_stim,3000,11405150,453000,stim TableauSimulator,1,47.261500265973154,,
+random_stim,10000,126690339,5010000,ultsim (C) one shot,120,403.3043955670437,,
+random_stim,10000,126690339,5010000,"ultsim (C) symbolic, all branches",120,,memory 1.05e+04 GB,
+random_stim,10000,126690339,5010000,stim TableauSimulator,1,8116.533727836038,,
+random_stim,30000,1140049486,45030000,ultsim (C) one shot,120,7619.48551725701,,
+random_stim,30000,1140049486,45030000,"ultsim (C) symbolic, all branches",120,,memory 7.56e+05 GB,
+random_stim,30000,1140049486,45030000,stim TableauSimulator,1,657439.2319547192,extrapolated,4.0

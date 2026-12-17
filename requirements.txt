@@ -1,0 +1,9 @@
+# ultsim needs numpy and a C compiler, which builds its kernels on the first import.
+# With the Python headers available the C extension (ultsim_ext.c) is built as well; without them
+# the one-file ctypes build is used (same results, more Python overhead per run).
+numpy>=1.22
+# Optional: comparisons in tests/test_ultsim.py, reproduce/benchmark_ultsim.py and ultsim_demo.ipynb.
+qiskit>=1.2
+qiskit-aer>=0.15
+stim>=1.13
+matplotlib>=3.5

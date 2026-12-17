@@ -1,0 +1,21 @@
+{
+  "time": "2026-11-19T14:42:26",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.43",
+  "cpu": "AMD EPYC 9555 64-Core Processor",
+  "cores": 256,
+  "ram_gb": 644.2,
+  "python": "3.12.14",
+  "numpy": "2.5.4",
+  "ultsim_backend": "c",
+  "ultsim_threads": 120,
+  "cpus_allowed": 120,
+  "stim": "1.16.0",
+  "stim_build": "stim._stim_sse2",
+  "stim_file": "/home/user/UltSim/reproduce/stim_native_build/stim-1.16.0/glue/python/src/stim/__init__.py",
+  "qiskit": "2.5.2",
+  "qiskit_aer": "0.18.2",
+  "slurm": {
+    "SLURM_CPUS_PER_TASK": "120",
+    "SLURM_MEM_PER_NODE": "614400"
+  }
+}

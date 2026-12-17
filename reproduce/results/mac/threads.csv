@@ -1,0 +1,9 @@
+task,n,gates,measurements,method,threads,seconds,note,exponent
+threads,3000,60000,3000,"ultsim (C, 1 threads)",1,0.0881827080011135,,
+threads,3000,60000,3000,"ultsim (C, 2 threads)",2,0.04854637500102399,,
+threads,3000,60000,3000,"ultsim (C, 4 threads)",4,0.02770862500074145,,
+threads,3000,60000,3000,"ultsim (C, 8 threads)",8,0.024189707999539678,,
+threads,10000,200000,10000,"ultsim (C, 1 threads)",1,1.8694779590005055,,
+threads,10000,200000,10000,"ultsim (C, 2 threads)",2,1.0073431250002614,,
+threads,10000,200000,10000,"ultsim (C, 4 threads)",4,0.5778121250004915,,
+threads,10000,200000,10000,"ultsim (C, 8 threads)",8,0.46404195800096204,,

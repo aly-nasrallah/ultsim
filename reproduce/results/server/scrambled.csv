@@ -1,0 +1,22 @@
+task,n,gates,measurements,method,threads,seconds,note,exponent
+scrambled,1000,200000,1000,ultsim (C) one shot,120,0.0055449510109610856,,
+scrambled,1000,200000,1000,"ultsim (C) symbolic, all branches",120,0.005830812966451049,,
+scrambled,1000,200000,1000,stim TableauSimulator,1,0.019572110963054,,
+scrambled,3000,600000,3000,ultsim (C) one shot,120,0.026691539969760925,,
+scrambled,3000,600000,3000,"ultsim (C) symbolic, all branches",120,0.029808668012265116,,
+scrambled,3000,600000,3000,stim TableauSimulator,1,0.2667306730290875,,
+scrambled,10000,2000000,10000,ultsim (C) one shot,120,0.40566099603893235,,
+scrambled,10000,2000000,10000,"ultsim (C) symbolic, all branches",120,0.4592325080302544,,
+scrambled,10000,2000000,10000,stim TableauSimulator,1,14.938202381017618,,
+scrambled,30000,6000000,30000,ultsim (C) one shot,120,4.2627154819783755,,
+scrambled,30000,6000000,30000,"ultsim (C) symbolic, all branches",120,4.866302922950126,,
+scrambled,30000,6000000,30000,stim TableauSimulator,1,354.8837246390176,,
+scrambled,100000,20000000,100000,ultsim (C) one shot,120,80.18559756694594,,
+scrambled,100000,20000000,100000,"ultsim (C) symbolic, all branches",120,98.45401401998242,,
+scrambled,100000,20000000,100000,stim TableauSimulator,1,12063.431815132964,,
+scrambled,300000,60000000,300000,ultsim (C) one shot,120,1872.79262221104,,
+scrambled,300000,60000000,300000,"ultsim (C) symbolic, all branches",120,2262.5451962740044,,
+scrambled,300000,60000000,300000,stim TableauSimulator,1,301191.765223521,extrapolated,2.93
+scrambled,500000,100000000,500000,ultsim (C) one shot,120,8616.977651979018,,
+scrambled,500000,100000000,500000,"ultsim (C) symbolic, all branches",120,10537.223844632972,,
+scrambled,500000,100000000,500000,stim TableauSimulator,1,1344572.3455446684,extrapolated,2.93

@@ -1,0 +1,35 @@
+task,n,gates,measurements,method,threads,seconds,note,exponent
+measure,1000,20000,1000,ultsim (C) one shot,64,0.003071013983571902,,
+measure,1000,20000,1000,"ultsim (C) symbolic, all branches",64,0.003499379992717877,,
+measure,1000,20000,1000,ultsim (pure Python) one shot,1,1.969526606000727,,
+measure,1000,20000,1000,stim TableauSimulator,1,0.015616332006175071,,
+measure,1000,20000,1000,Qiskit Aer stabilizer (1 shot),1,0.3065654379897751,,
+measure,1000,20000,1000,Qiskit StabilizerState.measure,1,3081.883841954026,,
+measure,3000,60000,3000,ultsim (C) one shot,64,0.01820183199015446,,
+measure,3000,60000,3000,"ultsim (C) symbolic, all branches",64,0.02131711901165545,,
+measure,3000,60000,3000,ultsim (pure Python) one shot,1,23.380293296999298,,
+measure,3000,60000,3000,stim TableauSimulator,1,0.23804079898400232,,
+measure,3000,60000,3000,Qiskit Aer stabilizer (1 shot),1,3.4847080949984957,,
+measure,3000,60000,3000,Qiskit StabilizerState.measure,1,83210.8637327587,extrapolated,3
+measure,10000,200000,10000,ultsim (C) one shot,64,0.19770523498300463,,
+measure,10000,200000,10000,"ultsim (C) symbolic, all branches",64,0.24875806900672615,,
+measure,10000,200000,10000,ultsim (pure Python) one shot,1,559.1043597469979,,
+measure,10000,200000,10000,stim TableauSimulator,1,15.45439934998285,,
+measure,10000,200000,10000,Qiskit Aer stabilizer (1 shot),1,154.45386230500299,,
+measure,10000,200000,10000,Qiskit StabilizerState.measure,1,3081883.8419540264,extrapolated,3
+measure,30000,600000,30000,ultsim (C) one shot,64,3.2329845190106425,,
+measure,30000,600000,30000,"ultsim (C) symbolic, all branches",64,4.052919395006029,,
+measure,30000,600000,30000,stim TableauSimulator,1,396.20317933600745,,
+measure,30000,600000,30000,Qiskit Aer stabilizer (1 shot),1,5363.976375130995,,
+measure,30000,600000,30000,Qiskit StabilizerState.measure,1,83210863.7327587,extrapolated,3
+measure,100000,2000000,100000,ultsim (C) one shot,64,72.76033509999979,,
+measure,100000,2000000,100000,"ultsim (C) symbolic, all branches",64,96.13701668498106,,
+measure,100000,2000000,100000,stim TableauSimulator,1,6994.801840079977,,
+measure,100000,2000000,100000,Qiskit Aer stabilizer (1 shot),1,261777.29264707357,extrapolated,3.23
+measure,100000,2000000,100000,Qiskit StabilizerState.measure,1,3081883841.954026,extrapolated,3
+measure,300000,6000000,300000,ultsim (C) one shot,64,1911.1671098609804,,
+measure,300000,6000000,300000,"ultsim (C) symbolic, all branches",64,2345.377629685012,,
+measure,300000,6000000,300000,stim TableauSimulator,1,96054.89303462832,extrapolated,2.38
+measure,500000,10000000,500000,ultsim (C) one shot,64,8364.295852728013,,
+measure,500000,10000000,500000,"ultsim (C) symbolic, all branches",64,12809.720332209981,,
+measure,500000,10000000,500000,stim TableauSimulator,1,324743.4213654089,extrapolated,2.38

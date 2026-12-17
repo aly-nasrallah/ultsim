@@ -1,0 +1,18 @@
+{
+  "time": "2026-11-24T14:27:55",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu": "Apple M2",
+  "cores": 8,
+  "ram_gb": 8.6,
+  "python": "3.10.9",
+  "numpy": "2.2.6",
+  "ultsim_backend": "c",
+  "ultsim_threads": 4,
+  "cpus_allowed": null,
+  "stim": "1.16.0",
+  "stim_build": "stim._stim_polyfill",
+  "stim_file": "<project>/UltSim/.venv/lib/python3.10/site-packages/stim/__init__.py",
+  "qiskit": "2.5.2",
+  "qiskit_aer": "0.17.2",
+  "slurm": {}
+}

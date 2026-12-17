@@ -1,0 +1,16 @@
+task,n,gates,measurements,method,threads,seconds,note,exponent
+qec,1999,20980,10990,ultsim (C) one shot,120,0.0026090979808941483,,
+qec,1999,20980,10990,"ultsim (C) symbolic, all branches",120,0.0030557920108549297,,
+qec,1999,20980,10990,stim TableauSimulator (MR),1,0.0077215139754116535,,
+qec,19999,209980,109990,ultsim (C) one shot,120,0.26817436795681715,,
+qec,19999,209980,109990,"ultsim (C) symbolic, all branches",120,0.4344825900043361,,
+qec,19999,209980,109990,stim TableauSimulator (MR),1,0.9549848049646243,,
+qec,199999,2099980,1099990,ultsim (C) one shot,120,7.657136696972884,,
+qec,199999,2099980,1099990,"ultsim (C) symbolic, all branches",120,26.62933626200538,,
+qec,199999,2099980,1099990,stim TableauSimulator (MR),1,299.5789471520111,,
+qec,399999,4199980,2199990,ultsim (C) one shot,120,26.296571345999837,,
+qec,399999,4199980,2199990,"ultsim (C) symbolic, all branches",120,173.89137512497837,,
+qec,399999,4199980,2199990,stim TableauSimulator (MR),1,1786.613410504011,,
+qec,999999,10499980,5499990,ultsim (C) one shot,120,136.83354669000255,,
+qec,999999,10499980,5499990,"ultsim (C) symbolic, all branches",120,,memory 1.29e+03 GB,
+qec,999999,10499980,5499990,stim TableauSimulator (MR),1,18932.647085822377,extrapolated,2.58
