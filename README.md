@@ -4,7 +4,7 @@ ultsim simulates stabilizer circuits: Clifford gates, measurements in the comput
 Pauli corrections controlled by measurement outcomes. It implements, as written, the rewrite rules of
 
 > A. Nasrallah and Y. Kholodov, *ultsim: an ultra-fast simulator of stabilizer circuits with
-> measurement, built on canonical ZX rewriting*.
+> measurement, built on canonical ZX rewriting*, arXiv:2612.28715.
 
 The outcomes can be kept as symbols. One run of a circuit then covers every outcome branch and
 returns a complete set of independent detectors, and shots are sampled from its record without
@@ -181,5 +181,8 @@ If you use ultsim in your work, please cite the paper:
       author = {Nasrallah, Aly and Kholodov, Yaroslav},
       title  = {ultsim: an ultra-fast simulator of stabilizer circuits with measurement,
                 built on canonical {ZX} rewriting},
-      year   = {2026}
+      year   = {2026},
+      eprint = {2612.28715},
+      archivePrefix = {arXiv},
+      primaryClass = {quant-ph}
     }
